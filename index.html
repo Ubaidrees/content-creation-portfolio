@@ -171,6 +171,39 @@ footer a:hover{text-decoration:underline}
  section{padding:44px 0 6px}
  .contact-cta .btn{width:100%;text-align:center}
 }
+
+/* highlight cards */
+.highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-6px}
+.hl{border:2px solid var(--ink);border-radius:10px;padding:22px 20px;background:var(--card);box-shadow:6px 6px 0 var(--ink)}
+.hl:nth-child(1){background:var(--yellow)}
+.hl:nth-child(2){background:#fff}
+.hl:nth-child(3){background:#dce8d8}
+.hl:nth-child(4){background:#f3d9cf}
+.hl b{font-family:'Fraunces',serif;font-size:2.15rem;font-weight:900;display:block;line-height:1}
+.hl span{font-weight:700;font-size:.92rem;display:block;margin-top:7px}
+.hl p{font-size:.88rem;color:#454037;margin-top:4px}
+/* photo strip */
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.photo{border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:var(--card)}
+.photo img{width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:top}
+.photo figcaption{padding:12px 14px;font-weight:800;font-size:.94rem}
+.photo figcaption span{display:block;font-weight:600;color:var(--muted);font-size:.84rem}
+/* work cards */
+.work-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wcard{border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.wcard img{width:100%;aspect-ratio:16/10.5;object-fit:cover;object-position:top;border-bottom:2px solid var(--ink)}
+.wcard .body{padding:18px 19px 20px}
+.wcard .kind{font-size:.76rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--red)}
+.wcard h3{font-size:1.16rem;font-weight:800;margin:6px 0 7px;line-height:1.3}
+.wcard p{color:var(--muted);font-size:.93rem}
+/* contact cards */
+.contact-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.ccard{border:2px solid #f3efe2;border-radius:10px;padding:20px;text-decoration:none;color:#f3efe2;display:block;transition:all .15s}
+.ccard:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.ccard span{font-size:.78rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;opacity:.85}
+.ccard b{display:block;font-size:1.04rem;margin-top:7px;word-break:break-word}
+@media(max-width:920px){.highlights{grid-template-columns:1fr 1fr}.work-cards{grid-template-columns:1fr 1fr}.contact-cards{grid-template-columns:1fr 1fr}.photos{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:600px){.photos{grid-template-columns:1fr}.work-cards{grid-template-columns:1fr}.contact-cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -207,14 +240,36 @@ footer a:hover{text-decoration:underline}
 </div></div>
 
 <main>
+<section style="padding-top:44px"><div class="wrap">
+  <div class="highlights">
+    <div class="hl"><b>79.8K</b><span>Plays on one reel</span><p>5,074 likes. Proof the hooks work, not just the posting.</p></div>
+    <div class="hl"><b>151</b><span>Posts on @ubaidspov</span><p>Comedy, storytimes, travel and PR, posted consistently.</p></div>
+    <div class="hl"><b>3</b><span>Brands run daily</span><p>Instagram comedy, Urdu AI stories, YouTube Shorts.</p></div>
+    <div class="hl"><b>13</b><span>Member media team</span><p>Led by me at AICP-DUET, photo, video and editing.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:34px"><div class="wrap">
+  <div class="sec-head"><span class="sec-num">★</span><h2>The creator</h2>
+  <p>On camera, on campus, on the road. The same face your audience will remember.</p></div>
+  <div class="photos">
+    <figure class="photo"><img src="img/ubaid-thar.jpg" alt="Ubaid in Thar" loading="lazy">
+      <figcaption>Thar Trip<span>Travel series, shot on location</span></figcaption></figure>
+    <figure class="photo"><img src="img/ubaid-black.jpg" alt="Ubaid at Dawood University" loading="lazy">
+      <figcaption>Dawood University<span>Where @ubaidspov lives</span></figcaption></figure>
+    <figure class="photo"><img src="img/ubaid-outdoor.jpg" alt="Ubaid outdoors" loading="lazy">
+      <figcaption>Director of Media<span>AICP-DUET, since Nov 2026</span></figcaption></figure>
+  </div>
+</div></section>
+
 <section id="brands"><div class="wrap">
   <div class="sec-head"><span class="sec-num">01</span><h2>The channels</h2>
   <p>Three audiences, three formats. Every one scripted, produced, edited and scheduled by me.</p></div>
 
   <article class="brand">
     <figure class="brand-media">
-      <img src="img/aicp-director.jpg" alt="Ubaid Idrees announcement poster">
-      <figcaption>The face behind @ubaidspov, from the AICP media team announcement.</figcaption>
+      <img src="img/ubaid-outdoor.jpg" alt="Muhammad Ubaid Idrees at Dawood University">
+      <figcaption>The face behind @ubaidspov, on campus at Dawood University.</figcaption>
     </figure>
     <div>
       <div class="kind">Personal brand · Instagram</div>
@@ -311,26 +366,27 @@ footer a:hover{text-decoration:underline}
 
 <section id="work"><div class="wrap">
   <div class="sec-head"><span class="sec-num">04</span><h2>Selected work</h2>
-  <p>The pieces brands ask about first.</p></div>
-
-  <div class="work-row"><div class="no">1</div>
-    <h3><span>Storytime</span>Quaid-e-Azam Storytime</h3>
-    <p>Part of my storytime run on @ubaidspov. A history story told like a dost telling it at a dhaba: hook in the first line, payoff saved for the end, comments full of people tagging friends.</p></div>
-  <div class="work-row"><div class="no">2</div>
-    <h3><span>Travel</span>Thar Trip Series</h3>
-    <p>One trip, a whole series. Shot on the road through Thar, sequenced and captioned so each reel stands alone but the arc keeps people coming back for the next part.</p></div>
-  <div class="work-row"><div class="no">3</div>
-    <h3><span>Brand PR</span>Two Perfume PRs and a Software PR</h3>
-    <p>PR collaborations shot in my own style, not ad-style. The product enters the story the way it would enter real life, which is why the audience watches instead of skipping.</p></div>
-  <div class="work-row"><div class="no">4</div>
-    <h3><span>Product</span>Shoots, Edits and Caption Packs</h3>
-    <p>Fashion and leather product content: clean e-commerce sets plus lifestyle backgrounds matched to the product, with captions written to sell, like the pearl khussa set above.</p></div>
-  <div class="work-row"><div class="no">5</div>
-    <h3><span>Community</span>AICP Announcement Series</h3>
-    <p>Cabinet and 13-member media team announcements for AICP-DUET in a blue to purple to pink gradient grid. It became the society's look, and I lead the team that shoots and edits it all.</p></div>
-  <div class="work-row"><div class="no">6</div>
-    <h3><span>Automation</span>AI Content Pipeline</h3>
-    <p>Script, voice, visuals, captions, scheduling, analytics. The system behind DeenVerse and KindPaws keeps a week of content ready ahead, and it can run a brand channel the same way.</p></div>
+  <p>The pieces brands ask about first, with the visuals to prove them.</p></div>
+  <div class="work-cards">
+    <article class="wcard"><img src="img/reel-top4.jpg" alt="Storytime reel" loading="lazy"><div class="body">
+      <div class="kind">Storytime · 29K plays</div><h3>Quaid-e-Azam Storytime</h3>
+      <p>History told like a dost at a dhaba. Hook in the first line, payoff at the end, 3,643 likes on the storytime reel above.</p></div></article>
+    <article class="wcard"><img src="img/ubaid-thar.jpg" alt="Ubaid in Thar" loading="lazy"><div class="body">
+      <div class="kind">Travel Series</div><h3>Thar Trip</h3>
+      <p>One trip, a whole series. Shot on the road, sequenced so every reel stands alone and the arc brings people back.</p></div></article>
+    <article class="wcard"><img src="img/product-khussa.jpg" alt="Product shoot" loading="lazy"><div class="body">
+      <div class="kind">Brand PR</div><h3>Perfume and Software PR</h3>
+      <p>Two perfume PRs and a software PR, shot in my own style. The product enters the story like real life, so nobody skips.</p></div></article>
+    <article class="wcard"><img src="img/aicp-director.jpg" alt="AICP announcement poster" loading="lazy"><div class="body">
+      <div class="kind">Community Media</div><h3>AICP Announcement Series</h3>
+      <p>Cabinet and media-team announcements in a blue to purple to pink grid that became the society's identity.</p></div></article>
+    <article class="wcard"><img src="img/deenverse-madina.jpg" alt="DeenVerse Madina visual" loading="lazy"><div class="body">
+      <div class="kind">AI Automation</div><h3>AI Content Pipeline</h3>
+      <p>Script, voice, visuals, captions, scheduling. A week of content always ready ahead, for my channels or yours.</p></div></article>
+    <article class="wcard"><img src="img/kindpaws-milo.jpg" alt="KindPaws Milo cover" loading="lazy"><div class="body">
+      <div class="kind">YouTube · Daily</div><h3>KindPaws Shorts System</h3>
+      <p>Hook-first Shorts with a 21-video buffer and Sunday analytics. A system, not a hobby.</p></div></article>
+  </div>
 </div></section>
 
 <section id="services"><div class="wrap">
@@ -387,10 +443,11 @@ footer a:hover{text-decoration:underline}
 <div class="contact" id="contact"><div class="wrap">
   <h2>Apna brand,<br><em>sahi audience</em> ke saamne.</h2>
   <p>PR, collab, invite, AI video content ya full social media management. Batao kya bana rahe ho, main bata dunga kaise dikhega.</p>
-  <div class="contact-cta">
-    <a class="btn btn-solid" href="https://wa.me/923323163610" target="_blank" rel="noopener">WhatsApp +92 332 316 3610</a>
-    <a class="btn" href="https://www.instagram.com/ubaidspov" target="_blank" rel="noopener">DM @ubaidspov</a>
-    <a class="btn" href="mailto:mubaid4341@gmail.com">mubaid4341@gmail.com</a>
+  <div class="contact-cards">
+    <a class="ccard" href="tel:+923323163610"><span>Call me</span><b>+92 332 316 3610</b></a>
+    <a class="ccard" href="https://wa.me/923323163610" target="_blank" rel="noopener"><span>WhatsApp</span><b>+92 332 316 3610</b></a>
+    <a class="ccard" href="mailto:mubaid4341@gmail.com?subject=PR%20%2F%20Collab%20for%20Ubaid"><span>Email me</span><b>mubaid4341@gmail.com</b></a>
+    <a class="ccard" href="https://www.instagram.com/ubaidspov" target="_blank" rel="noopener"><span>Instagram DM</span><b>@ubaidspov</b></a>
   </div>
 </div></div>
 
