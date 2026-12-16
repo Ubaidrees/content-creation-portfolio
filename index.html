@@ -12,7 +12,7 @@
 <link rel="icon" href="profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Noto+Nastaliq+Urdu:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
@@ -45,7 +45,7 @@ img{display:block;max-width:100%}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
 .eyebrow{font-size:.82rem;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:var(--red);margin-bottom:16px}
 h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;letter-spacing:-1px}
-h1 .thin{display:block;font-weight:600;font-style:italic;font-size:.62em;color:var(--green);letter-spacing:-.5px;margin-top:6px}
+h1 .thin{display:block;font-weight:600;font-style:italic;font-size:.62em;color:#d9c39a;letter-spacing:-.5px;margin-top:6px}
 .hero p.intro{margin-top:22px;font-size:1.08rem;color:#ddd2bf;max-width:580px}
 .hero p.intro b{background:linear-gradient(transparent 62%,#4a3a28 62%)}
 .hero-cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
@@ -227,6 +227,19 @@ footer a:hover{text-decoration:underline}
 #cursor{position:fixed;left:0;top:0;width:38px;height:38px;border:2px solid #e8cf9f;border-radius:50%;pointer-events:none;z-index:99;transform:translate(-50%,-50%);transition:width .18s,height .18s,background .18s;mix-blend-mode:difference}
 #cursor.big{width:64px;height:64px;background:rgba(232,207,159,.18)}
 @media(hover:none){#cursor{display:none}}
+
+.urdu{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;text-align:left;font-size:clamp(1.7rem,5.4vw,2.6rem);line-height:2.1;color:#e8cf9f;font-weight:700;margin-top:6px}
+h1{color:#f7f0df}
+.eyebrow{color:#e0a37e}
+.sec-num,.work-row .no{color:#e0a37e}
+.brand .kind,.work-row h3 span,.checks li::before{color:#cdbb96}
+.role .when{color:#e0a37e}
+.hl b,.hl span{color:#f2ead9}
+.hl p{color:#cbbda3}
+.fact b{color:#f2ead9}
+.collage .badge{background:#e8cf9f;color:#211d19}
+.collage .nameplate{background:#211c16;color:#f2ead9}
+.pstep b{color:#e8cf9f;-webkit-text-stroke:0}
 </style>
 </head>
 <body>
@@ -243,7 +256,9 @@ footer a:hover{text-decoration:underline}
 <header class="hero"><div class="wrap"><div class="hero-grid">
   <div>
     <div class="eyebrow">Content Creator · Karachi · DM for PR, Collab, Invite</div>
-    <h1>Sir neeche,<br>kaam upar.<span class="thin">Muhammad Ubaid Idrees makes reels people finish.</span></h1>
+    <h1>Muhammad<br>Ubaid Idrees</h1>
+    <div class="urdu">سر نیچے، کام اوپر</div>
+    <p class="serif" style="font-size:1.25rem;font-style:italic;color:#d9c39a;margin-top:2px">Content creator who makes reels people finish.</p>
     <p class="intro">University comedy and storytimes on <b>@ubaidspov</b>, AI animated Islamic stories on <b>@deenverse.ui</b>, and daily AI Shorts on YouTube. I also lead the 13-member media team at AICP-DUET, so I know both sides of the camera: creator and crew.</p>
     <div class="hero-cta">
       <a class="btn btn-solid" href="https://www.instagram.com/ubaidspov" target="_blank" rel="noopener">Watch @ubaidspov</a>
